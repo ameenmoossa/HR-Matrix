@@ -1,0 +1,148 @@
+/* --------------------------
+   MAIN WRAPPER
+-------------------------- */
+.settings-wrapper {
+  padding: 20px 40px;
+  font-family: "Inter", sans-serif;
+  background: #f5f7fb;
+  min-height: 100vh;
+}
+
+/* --------------------------
+   TOPBAR: BACK BUTTON
+-------------------------- */
+.settings-topbar {
+  
+  justify-content: flex-end;
+  margin-bottom: 20px;
+}
+
+.back-btn {
+  background: #2e4cf5;
+  color: #ffffff;
+  border: none;
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+}
+
+/* .back-btn:hover {
+  background: #0062ff;
+} */
+
+/* --------------------------
+   SETTINGS PAGE BOX
+-------------------------- */
+.settings-page {
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  max-width: 900px;
+  margin: auto;
+}
+
+.settings-page h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 18px;
+  margin-top: 15px;
+}
+
+/* --------------------------
+   LABELS + INPUT FIELDS
+-------------------------- */
+label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  margin-top: 12px;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  outline: none;
+  font-size: 15px;
+  background: #f9fafb;
+  transition: 0.2s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #1a73e8;
+  background: #fff;
+}
+
+/* --------------------------
+   2 GRID LAYOUT FOR EMAIL + PHONE
+-------------------------- */
+.two-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+/* --------------------------
+   DIVIDER
+-------------------------- */
+.divider {
+  border: none;
+  border-top: 1px solid #e5e7eb;
+  margin: 30px 0;
+}
+
+/* --------------------------
+   SYSTEM PREFERENCES ROW
+-------------------------- */
+.pref-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 22px 0;
+}
+
+.pref-row select {
+  width: 200px;
+}
+
+.subtext {
+  font-size: 13px;
+  color: #6b7280;
+  margin-top: 2px;
+}
+
+/* --------------------------
+   SAVE BUTTON
+-------------------------- */
+.save-btn {
+  margin-top: 30px;
+  background: #1a73e8;
+  color: #ffffff;
+  padding: 14px 22px;
+  border: none;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  float: right;
+  transition: 0.2s;
+}
+
+.save-btn:hover {
+  background: #1664cf;
+}

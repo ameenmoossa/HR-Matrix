@@ -1,0 +1,237 @@
+/* -------------------------------------- */
+/* PAGE BASE */
+.leave-page {
+  padding: 28px;
+  font-family: Inter, sans-serif;
+  background: #f9fafb;
+}
+
+/* -------------------------------------- */
+/* TITLE */
+.title {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.subtitle {
+  color: #6b7280;
+  margin-bottom: 25px;
+}
+
+/* -------------------------------------- */
+/* HOME BUTTON (TOP RIGHT) */
+.leave-topbar-left {
+  width: 100%;
+  justify-content: flex-end;
+  margin-bottom: 10px;
+}
+
+.leave-home-btn {
+  background: #2563eb;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.leave-home-btn:hover {
+  background: #1d4ed8;
+}
+
+/* -------------------------------------- */
+/* STATS CARDS */
+.stats-row {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.stat-card {
+  flex: 1;
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+}
+
+.stat-card h2 {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.stat-card p {
+  margin-top: 5px;
+  font-weight: 500;
+}
+
+.stat-card span {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* -------------------------------------- */
+/* APPLY FORM */
+.apply-box {
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+}
+
+.apply-box h3 {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.apply-form {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+
+.apply-form select,
+.apply-form input {
+  padding: 10px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.apply-form select:focus,
+.apply-form input:focus {
+  border-color: #2563eb;
+}
+
+.apply-btn {
+  padding: 10px 22px;
+  background: #2563eb;
+  color: white;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.apply-btn:hover {
+  background: #1d4ed8;
+}
+
+/* -------------------------------------- */
+/* LEAVE LIST SECTIONS */
+.leave-list {
+  margin-top: 25px;
+}
+
+.leave-list h3 {
+  margin-bottom: 12px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* -------------------------------------- */
+/* LEAVE ITEM CARD */
+.leave-item {
+  background: white;
+  border: 1px solid #e5e7eb;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+}
+
+.leave-item h4 {
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.reason {
+  color: #374151;
+  font-size: 15px;
+}
+
+.dates {
+  font-size: 14px;
+  color: #6b7280;
+  margin-top: 2px;
+}
+
+/* -------------------------------------- */
+/* TAGS (Pending / Approved / Rejected) */
+.status-tag {
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.status-pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.status-approved {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.status-rejected {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* -------------------------------------- */
+/* BUTTONS */
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.approve-btn {
+  background: #16a34a;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.approve-btn:hover {
+  background: #15803d;
+}
+
+.reject-btn {
+  background: #dc2626;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.reject-btn:hover {
+  background: #b91c1c;
+}
+
+/* -------------------------------------- */
+/* NO LEAVES MESSAGE */
+.no-leaves {
+  color: #6b7280;
+  font-size: 14px;
+  padding: 5px 0;
+}

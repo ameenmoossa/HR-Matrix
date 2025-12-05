@@ -1,0 +1,299 @@
+/* PAGE WRAPPER */
+.attendance-page {
+  padding: 30px;
+  font-family: "Inter", sans-serif;
+}
+
+.subtitle {
+  color: #6b7280;
+  margin-bottom: 25px;
+  margin-top: 5px;
+}
+
+/* ---------------- TOP STAT CARDS ---------------- */
+.attendance-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+  margin-bottom: 35px;
+}
+
+.a-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  padding: 25px;
+  border-radius: 16px;
+  text-align: center;
+  transition: 0.2s;
+}
+
+.a-card h2 {
+  font-size: 32px;
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+
+.a-card p {
+  font-size: 15px;
+  color: #6b7280;
+  margin-bottom: 6px;
+}
+
+.a-card span {
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+/* CARD COLORS */
+.present h2 {
+  color: #22c55e;
+}
+.absent h2 {
+  color: #ef4444;
+}
+.late h2 {
+  color: #f59e0b;
+}
+.total h2 {
+  color: #3b82f6;
+}
+
+/* ---------------- RECENT ATTENDANCE ---------------- */
+.recent-attendance-box {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 16px;
+  border: 1px solid #e5e7eb;
+  margin-bottom: 40px;
+}
+
+.recent-attendance-box h2 {
+  margin-bottom: 18px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.attendance-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.attendance-table th {
+  text-align: left;
+  padding: 14px 10px;
+  background: #f9fafb;
+  border-bottom: 1px solid #e5e7eb;
+  color: #6b7280;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.attendance-table td {
+  padding: 14px 10px;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 15px;
+  color: #374151;
+}
+
+.attendance-table tr:hover {
+  background: #f9fafb;
+}
+
+/* ---------------- STATUS BADGES ---------------- */
+.att-status {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+  display: inline-block;
+}
+
+.att-status.present {
+  background: #d1fae5;
+  color: #059669;
+}
+
+.att-status.absent {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.att-status.late {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.att-status.in-office {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.att-status.remote {
+  background: #ede9fe;
+  color: #7c3aed;
+}
+
+/* ---------------- MONTHLY CALENDAR ---------------- */
+.calendar-container {
+  margin-top: 30px;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 16px;
+  border: 1px solid #e5e7eb;
+}
+
+.calendar-container h2 {
+  margin-bottom: 18px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 14px;
+}
+
+.calendar-day {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 20px 0;
+  text-align: center;
+  font-size: 16px;
+  color: #374151;
+  transition: 0.2s;
+}
+
+.calendar-day:hover {
+  background: #eef2ff;
+  cursor: pointer;
+}
+
+.calendar-day.today {
+  background: #dbeafe;
+  border-color: #93c5fd;
+  color: #1e3a8a;
+  font-weight: 700;
+  box-shadow: 0 4px 10px rgba(147, 197, 253, 0.4);
+}
+
+
+
+
+
+
+
+
+
+
+.attendance-topbar-left {
+  width: 100%;
+  justify-content: flex-end;
+  padding: 20px;
+}
+
+.attendance-home-btn {
+  background: #2563eb;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.attendance-home-btn:hover {
+  background: #1e4ed8;
+}
+
+.weekday-row {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  margin-bottom: 10px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.weekday {
+  padding: 10px 0;
+  color: #4b5563;
+}
+
+.day-present {
+  background:#d1fadf !important;
+  border:2px solid #22c55e;
+}
+
+.day-absent {
+  background:#ffe2e2 !important;
+  border:2px solid #ef4444;
+}
+
+.day-late {
+  background:#fff4ce !important;
+  border:2px solid #f59e0b;
+}
+
+.day-other {
+  background:#e5e7eb !important;
+}
+
+.selected-day-box {
+  margin-top: 25px;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+
+
+
+
+/* FIX: Proper 7 column calendar */
+.calendar-grid-7 {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 15px;
+}
+
+/* weekdays row */
+.weekday-row {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  margin-bottom: 10px;
+}
+
+.weekday {
+  text-align: center;
+  font-weight: bold;
+  color: #111827;
+}
+
+/* attendance colors */
+.day-present {
+  background: #d1fadf !important;
+  border: 2px solid #22c55e;
+}
+.day-absent {
+  background: #ffe2e2 !important;
+  border: 2px solid #ef4444;
+}
+.day-late {
+  background: #fff4ce !important;
+  border: 2px solid #f59e0b;
+}
+
+/* today's highlight */
+.today {
+  background: #dbeafe !important;
+  border: 2px solid #3b82f6;
+}
+
+
+
+
+
+

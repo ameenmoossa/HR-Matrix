@@ -1,0 +1,404 @@
+/* ================================
+   PAGE WRAPPER
+================================ */
+.resume-page {
+  padding: 30px;
+  font-family: "Inter", sans-serif;
+  background: #fafafa;
+}
+
+/* ================================
+   TITLES
+================================ */
+h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.section-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 40px;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.section-title span {
+  background: #e8edf2;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.section-title.strong {
+  color: #22c55e;
+}
+
+.section-title.partial {
+  color: #eab308;
+}
+
+.section-title.low {
+  color: #6b7280;
+}
+
+/* ================================
+   REQUIRED SKILLS
+================================ */
+.required-box {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  margin-bottom: 30px;
+}
+
+.label {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.tag {
+  background: #eef2ff;
+  padding: 7px 12px;
+  border-radius: 6px;
+  border: 1px solid #c7d2fe;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.tag button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.add-skill-area {
+  display: flex;
+  gap: 10px;
+}
+
+.add-skill-area input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.add-btn {
+  padding: 10px 18px;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* ================================
+   CANDIDATE GRID
+================================ */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 20px;
+}
+
+/* ================================
+   CARD BASE
+================================ */
+.card {
+  background: #ffffff;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  transition: 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Strong = Green Border */
+.card-strong {
+  border: 2px solid #bbf7d0;
+  background: #f0fdf4;
+}
+
+/* Partial = Yellow Border */
+.card-partial {
+  border: 2px solid #fef9c3;
+  background: #fefce8;
+}
+
+/* Low = Gray Border */
+.card-low {
+  border: 2px solid #e5e7eb;
+  background: #f9fafb;
+}
+
+/* ================================
+   CARD HEADER
+================================ */
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.card-header h3 {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+/* ================================
+   SCORE BADGE
+================================ */
+.score {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.score-strong {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.score-partial {
+  background: #fef9c3;
+  color: #b45309;
+}
+
+.score-low {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+/* ================================
+   EXPERIENCE TEXT
+================================ */
+.exp {
+  color: #6b7280;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+/* ================================
+   SKILL TAGS
+================================ */
+.skills {
+  margin-bottom: 18px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.skill {
+  background: #f1f5f9;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  border: 1px solid #e2e8f0;
+}
+
+/* ================================
+   BUTTONS
+================================ */
+.buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.view-btn {
+  flex: 1;
+  padding: 10px;
+  background: #f8fafc;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+}
+
+.shortlist-btn {
+  flex: 1;
+  padding: 10px;
+  background: #2563eb;
+  color: #fff;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+
+
+
+/* MODAL OVERLAY */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 50;
+}
+
+/* MODAL BOX */
+.modal-box {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  width: 420px;
+  animation: fadeIn 0.2s ease;
+}
+
+.modal-skill-list {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+
+.close-modal {
+  margin-top: 18px;
+  padding: 10px 18px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* BUTTON STATES */
+.active-shortlist {
+  background: #16a34a !important;
+  color: white !important;
+}
+
+.active-reject {
+  background: #dc2626 !important;
+  color: white !important;
+}
+
+.active-view {
+  background: #e0f2fe !important;
+  color: #0369a1 !important;
+}
+
+
+
+.disabled-card button {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.disabled-card .reject-btn {
+  opacity: 1;
+  cursor: default;
+}
+
+
+.home-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 20px;
+  /* margin-left: 1700px; */
+}
+
+.home-btn:hover {
+  background: #1e4fcf;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* STYLE DEFAULT FILE INPUT BUTTON */
+input[type="file"] {
+  font-size: 14px;
+  padding: 10px;
+}
+
+/* Chrome / Edge / Opera */
+input[type="file"]::-webkit-file-upload-button {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+input[type="file"]::-webkit-file-upload-button:hover {
+  background: #372fbb;
+}
+
+/* Firefox */
+input[type="file"]::file-selector-button {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+input[type="file"]::file-selector-button:hover {
+  background: #372fbb;
+}
+
+
+
+
+
+
+
+

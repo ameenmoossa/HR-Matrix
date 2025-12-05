@@ -1,0 +1,249 @@
+/* ---------------- MAIN WRAPPER ---------------- */
+.payroll-wrapper {
+  padding: 28px;
+  background: #f5f7fa;
+  font-family: Inter, sans-serif;
+}
+
+/* ---------------- HEADER ---------------- */
+.top-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.top-header h1 {
+  font-size: 26px;
+  color: #111827;
+  font-weight: 600;
+}
+
+.top-header p {
+  color: #6b7280;
+  margin-top: 4px;
+}
+
+.top-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+/* Buttons */
+.export-btn,
+.process-btn {
+  padding: 8px 14px;
+  height: 38px;
+  border-radius: 8px;
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.export-btn {
+  background: white;
+  border: 1px solid #e5e7eb;
+  color: #374151;
+}
+
+.process-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+}
+
+/* ---------------- MONTH PICKER ---------------- */
+.month-picker {
+  width: 260px;
+  padding: 14px 18px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.month-picker input {
+  border: none;
+  outline: none;
+  font-size: 15px;
+  color: #374151;
+}
+
+/* ---------------- SUMMARY CARDS ---------------- */
+.summary-row {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.summary-card {
+  flex: 1;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 22px;
+}
+
+.summary-card .big {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.summary-card .label {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* Blue icon alignment */
+.icon-blue {
+  position: relative;
+  padding-left: 50px !important;
+}
+
+.icon-blue .icon {
+  position: absolute;
+  left: 18px;
+  top: 16px;
+  font-size: 26px;
+  color: #3b82f6;
+}
+
+/* ---------------- TABLE WRAPPER ---------------- */
+.table-box {
+  background: white;
+  padding: 24px;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+}
+
+.table-box table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.table-box th {
+  padding: 14px 10px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 14px;
+  font-weight: 500;
+  color: #6b7280;
+}
+
+.table-box td {
+  padding: 16px 10px;
+  border-bottom: 1px solid #f1f5f9;
+  vertical-align: middle;
+}
+
+/* ---------------- EMPLOYEE CELL ---------------- */
+.employee-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.employee-avatar {
+  width: 38px;
+  height: 38px;
+  background: #e5edff;
+  color: #3b5bdb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.employee-info .emp-name {
+  font-weight: 500;
+  color: #111827;
+}
+
+.employee-info .emp-dept {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* DEDUCTIONS (RED) */
+.deduction {
+  color: #dc2626;
+  font-weight: 500;
+}
+
+/* ---------------- STATUS BADGES ---------------- */
+.status {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+  display: inline-block;
+}
+
+.status.processed {
+  background: #d1fae5;
+  color: #059669;
+}
+
+.status.pending {
+  background: #fff7d6;
+  color: #b45309;
+}
+
+/* ---------------- ACTION ICONS ---------------- */
+.actions .action-icon {
+  cursor: pointer;
+  margin-right: 10px;
+  color: #6b7280;
+  transition: 0.2s;
+}
+
+.actions .action-icon:hover {
+  color: #111827;
+}
+
+/* No records */
+.no-records {
+  text-align: center;
+  padding: 20px;
+  color: #6b7280;
+  font-size: 15px;
+}
+
+/* ---------------- HOME BUTTON ---------------- */
+.payroll-topbar-left {
+  width: 100%;
+
+  justify-content: flex-end;
+  padding: 20px;
+}
+
+.payroll-home-btn {
+  background: #2563eb;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.payroll-home-btn:hover {
+  background: #1d4ed8;
+}
+
+
+
+
+
+
+
+

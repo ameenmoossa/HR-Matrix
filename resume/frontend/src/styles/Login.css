@@ -1,0 +1,167 @@
+/* Container */
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f4f7fb;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+/* Card */
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  background: white;
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: 0 10px 30px rgba(28, 45, 71, 0.06);
+  border: 1px solid rgba(20, 36, 63, 0.04);
+}
+
+/* Top */
+.login-top { text-align: center; margin-bottom: 6px; }
+.logo-box {
+  width: 64px;
+  height: 64px;
+  background: #1479ff;
+  border-radius: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  box-shadow: 0 6px 18px rgba(20, 55, 150, 0.08);
+}
+.login-title {
+  margin: 12px 0 2px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #0f1724;
+}
+.login-sub {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* Messages */
+.msgbox { font-size: 13px; padding: 10px 12px; border-radius: 8px; margin-bottom: 12px; }
+.msg-error { background: #fff1f0; color: #9b2c2c; border: 1px solid #ffd6d6; }
+.msg-success { background: #f0fdf4; color: #14532d; border: 1px solid #bbf7d0; }
+
+/* Forms */
+.login-form { display: block; margin-top: 6px; }
+.label { display: block; font-size: 13px; color: #374151; margin: 8px 0 6px; }
+
+/* Input row with icon */
+.input-row { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+.input-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background: #f3f4f6;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #6b7280;
+  flex-shrink: 0;
+}
+.input {
+  flex: 1;
+  height: 40px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid #e6edf3;
+  outline: none;
+  font-size: 14px;
+  color: #0f1724;
+  background: #ffffff;
+  box-sizing: border-box;
+}
+.input:focus { 
+  box-shadow: 0 6px 18px rgba(20, 55, 150, 0.06); 
+  border-color: rgba(20, 55, 150, 0.16); 
+}
+
+/* Small note */
+.hr-note { font-size: 12px; color: #6b7280; margin: 6px 0 10px; text-align: center; }
+
+/* Links row */
+.links-row { display: flex; justify-content: space-between; margin-bottom: 12px; }
+.link-btn {
+  background: transparent;
+  border: none;
+  color: #0f62ff;
+  font-size: 13px;
+  cursor: pointer;
+  padding: 4px 6px;
+}
+.link-btn:hover { text-decoration: underline; }
+
+/* Buttons */
+.center-row { display:flex; justify-content:center; margin: 12px 0; }
+
+.primary-btn {
+  width: 180px;
+  height: 44px;
+  background: linear-gradient(180deg,#1f6eff,#0066ff);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(13, 61, 170, 0.12);
+  transition: all 0.3s ease-in-out;  /* ⭐ ADDED */
+}
+
+/* ⭐ ADDED — BUTTON ANIMATION ⭐ */
+.primary-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(0, 132, 255, 0.35);
+  background: linear-gradient(180deg,#2f80ff,#0a60ff);
+}
+
+.primary-btn:active {
+  transform: scale(0.96);
+}
+
+/* SUCCESS & SECONDARY */
+.success-btn {
+  width: 180px;
+  height: 40px;
+  background: linear-gradient(180deg,#12b76a,#039855);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.secondary-btn {
+  width: 180px;
+  height: 40px;
+  background: #fff;
+  border: 1px solid #e6edf3;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+/* headings */
+.form-heading { font-size: 15px; font-weight: 600; margin-bottom: 6px; text-align: center; }
+
+/* small responsive tweak */
+@media (max-width: 480px) {
+  .login-card { padding: 18px; border-radius: 14px; }
+  .primary-btn, .success-btn, .secondary-btn { width: 100%; }
+}
+
+
+
+
+
+
+
+
+
+
